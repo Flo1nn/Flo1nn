@@ -23,4 +23,4 @@ I'm interested in software engineering, AI, and building practical solutions to 
 
 [LinkedIn](https://www.linkedin.com/in/eoin-leslie-flores-59500639b) · [GitHub](https://github.com/Flo1nn)
 
-Outside of programming, I'm a competitive sprinter, photographer, and Spanish learner.
+Outside of programming, I'm a competitive sprinter, photographer.
